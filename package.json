@@ -1,0 +1,13 @@
+{
+  "name": "desa-niaga-bumdes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "No build/runtime dependencies. Dependencies below are optional developer QA only.",
+  "scripts": {
+    "test": "node tests/engine-test.cjs && node tests/dom-test.cjs && node tests/responsive-test.cjs && node tests/sql-test.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.1",
+    "jsdom": "31.0.1"
+  }
+}

@@ -4,7 +4,7 @@
   "private": true,
   "description": "No build/runtime dependencies. Dependencies below are optional developer QA only.",
   "scripts": {
-    "test": "node tests/engine-test.cjs && node tests/dom-test.cjs && node tests/responsive-test.cjs && node tests/sql-test.mjs"
+    "test": "node tests/engine-test.cjs && node tests/dom-test.cjs && node tests/responsive-test.cjs && node tests/sql-test.mjs && node tests/public-test.cjs && node tests/shop-test.cjs && node tests/portal-sql-test.mjs && node tests/admin-test.cjs"
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.6.1",

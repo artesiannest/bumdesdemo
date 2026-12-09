@@ -1,3 +1,11 @@
+# Dashboard Admin, CMS, dan Penjualan
+
+Pembaruan terbaru: dashboard admin, editor konten, produk, pesanan, serta analitik. Baca **PANDUAN ADMIN KONTEN DAN PENJUALAN.md** dan jalankan migrasi **supabase/03_portal_dan_penjualan.sql** setelah schema.sql pada proyek BUMDes.
+
+# Pembaruan: halaman publik
+
+Alamat utama kini membuka halaman publik. Login pengelola melalui tombol Admin / #admin. Baca PEMBARUAN HALAMAN PUBLIK.md untuk cara memperbarui lima file frontend, mengatur konten, serta batas fitur publik.
+
 # Desa Niaga — Sistem Manajemen BUM Desa
 
 Aplikasi modern dan responsif untuk satu BUM Desa dengan beberapa segmen operasional. Frontend HTML/CSS/JavaScript tanpa proses build; backend Supabase PostgreSQL + Authentication + RLS + RPC. Dapat ditempatkan pada GitHub Pages. Tidak memerlukan Node.js, Render, atau server Node tersendiri untuk pemakaian online.

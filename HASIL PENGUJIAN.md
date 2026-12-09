@@ -31,3 +31,13 @@ Pemakaian aplikasi tidak membutuhkan npm. Untuk pengembang yang ingin mengulang 
 
 ## Responsif dan sinkronisasi
 Pemeriksaan terbaru dan batas verifikasi tercantum di **PANDUAN MULTI DEVICE.md**. Tes otomatis tambahan tersedia di `tests/responsive-test.cjs`.
+
+
+## Halaman publik 9 Desember 2026
+
+Lulus public-test.cjs: enam rute publik, tanpa request API privat, pencarian katalog, detail produk, kontak kosong/WhatsApp, tracking belum terhubung, artikel, login dan demo, kembali ke publik. Browser desktop dan simulasi HP/tablet diperiksa. Lihat PEMBARUAN HALAMAN PUBLIK.md.
+
+
+## Admin, CMS, dan pesanan
+
+Tambahan: shop-test.cjs, portal-sql-test.mjs, admin-test.cjs. Lulus siklus status, alokasi/pengembalian stok, penolakan stok tidak cukup, harga server, snapshot, CAS, peran dan anon published-only, migrasi ulang, seluruh editor, publikasi ke portal, grafik dan akses keuangan. Browser desktop dan simulasi HP diperiksa. Belum diuji pada Supabase produksi.
